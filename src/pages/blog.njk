@@ -1,0 +1,33 @@
+---
+permalink: /blog/
+layout: layouts/base.njk
+crumb: "Blog"
+gate: posts
+title: "Blog"
+seo_title: "Exercise Blog: Home Workouts, Form Tips and Mistakes to Avoid"
+description: "Illustrated home exercise articles and routines for every level: how to do each move, the common mistakes to avoid, and how to stay safe."
+---
+{% import "components.njk" as c %}
+{% include "partials/breadcrumbs.njk" %}
+<header class="prose page-head">
+  <h1>Blog</h1>
+  <p class="promise">Illustrated routines and articles for working out at home: what to do, what to skip, and how to keep it safe.</p>
+</header>
+<div class="wrap section">
+  {% set shown = [] %}
+  {% for cat in catalog.catList %}{% if cat.status != "off" %}{% set _ = shown.push(cat) %}{% endif %}{% endfor %}
+  {% if shown.length %}
+  <h2>Topics</h2>
+  <ul class="linklist" style="margin-bottom:var(--space-4)">
+    {% for cat in shown %}<li><a href="{{ cat.url }}">{{ cat.name }}</a> <span class="muted">({{ cat.postCount }})</span></li>{% endfor %}
+  </ul>
+  {% endif %}
+  <h2>Latest posts</h2>
+  {% if catalog.posts.length %}
+  <ul class="grid grid--3" style="margin-top:var(--space-3)">
+    {% for p in catalog.posts %}{% if not p.placeholder %}<li>{{ c.postCard(p) }}</li>{% endif %}{% endfor %}
+  </ul>
+  {% else %}
+  <p>New articles are on the way.</p>
+  {% endif %}
+</div>

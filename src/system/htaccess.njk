@@ -53,6 +53,9 @@ ErrorDocument 404 /404.html
   # 5) Feed do blog antigo -> feed novo (equivalente de verdade)
   RewriteRule ^feeds/ /feed.xml [R=301,L]
 
+  # Posts e categorias foram para /blog/ em 03/12/2026: endereco antigo /<categoria>/... -> /blog/<categoria>/...
+  RewriteRule ^({% for c in catalog.catList %}{{ c.slug }}{% if not loop.last %}|{% endif %}{% endfor %})(/.*)?$ /blog/$1$2 [R=301,L]
+
   # 6) O restante dos padrões antigos (/2009/03/algo.html, /search/label/algo) NÃO é
   #    redirecionado em massa: cai no 404 abaixo, que lista as categorias.
   #    Mandar tudo para a home ou para /exercises/ é tratado pelo Google como página

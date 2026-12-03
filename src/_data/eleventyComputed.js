@@ -26,6 +26,7 @@ export default {
     if (["post", "exercise", "product", "category"].includes(d.type)) return !!entry(d)?.indexable;
     if (hasPlaceholder(d.title, d.description, d.page.rawInput)) return false;
     if (d.type === "home" && hasPlaceholder(d.site.tagline, d.site.description, d.site.brand_line, d.site.about_blurb, d.site.home)) return false;
+    if (d.gate === "posts") return d.catalog.posts.some((p) => p.indexable);
     if (d.gate === "products") return d.catalog.counts.indexableProducts >= d.site.min_products_for_catalog;
     if (d.gate === "exercises") return d.catalog.counts.indexableExercises >= d.site.min_exercises_for_library;
     return true;
@@ -38,11 +39,11 @@ export default {
     const here = (name) => ({ name, url: d.page.url });
     if (d.type === "post") {
       const c = d.catalog.categories[d.category];
-      return [home, { name: c.name, url: c.url }, here(d.title)];
+      return [home, { name: "Blog", url: "/blog/" }, { name: c.name, url: c.url }, here(d.title)];
     }
     if (d.type === "exercise") return [home, { name: "Exercise library", url: "/exercises/" }, here(d.name)];
     if (d.type === "product") return [home, { name: "Printables", url: "/printables/" }, here(d.name)];
-    if (d.type === "category") return [home, here(d.catalog.categories[d.key].name)];
+    if (d.type === "category") return [home, { name: "Blog", url: "/blog/" }, here(d.catalog.categories[d.key].name)];
     if (d.crumb) return [home, here(d.crumb)];
     return [];
   }, []),

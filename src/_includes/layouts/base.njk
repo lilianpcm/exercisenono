@@ -66,10 +66,10 @@ gtag("js",new Date());
     <div class="wrap menu__in">
       <nav class="nav" id="site-nav" aria-label="Main">
         <ul>
-          {% for cat in catalog.liveCats %}<li><a href="{{ cat.url }}"{% if page.url == cat.url %} aria-current="page"{% endif %}>{{ cat.name }}</a></li>{% endfor %}
-          <li><a href="/exercises/"{% if page.url == "/exercises/" %} aria-current="page"{% endif %}>Exercises</a></li>
-          <li><a href="/free-printables/"{% if page.url == "/free-printables/" %} aria-current="page"{% endif %}>Free Printables</a></li>
-          <li><a href="/printables/"{% if page.url == "/printables/" %} aria-current="page"{% endif %}>Shop</a></li>
+          <li><a href="/blog/"{% if (page.url or "").startsWith("/blog/") %} aria-current="page"{% endif %}>Blog</a></li>
+          <li><a href="/exercises/"{% if (page.url or "").startsWith("/exercises/") %} aria-current="page"{% endif %}>Exercise Library</a></li>
+          <li><a href="/printables/"{% if (page.url or "").startsWith("/printables/") %} aria-current="page"{% endif %}>Printables</a></li>
+          <li><a href="/free-printables/"{% if (page.url or "").startsWith("/free-printables/") %} aria-current="page"{% endif %}>Free Printables</a></li>
           <li><a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a></li>
         </ul>
       </nav>
@@ -87,6 +87,7 @@ gtag("js",new Date());
     {% include "partials/social.njk" %}
     <nav aria-label="Footer">
       <ul class="site-footer__links">
+        <li><a href="/blog/">Blog</a></li>
         {% for cat in catalog.liveCats %}<li><a href="{{ cat.url }}">{{ cat.name }}</a></li>{% endfor %}
         <li><a href="/exercises/">Exercise library</a></li>
         <li><a href="/printables/">Printables</a></li>
