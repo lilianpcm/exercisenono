@@ -60,6 +60,10 @@ What exercise *can* do is build muscle under the skin. When fat leaves an area, 
 - **Age.** Skin naturally loses elasticity as we get older.
 - **Genetics and sun exposure.** Sun damage weakens skin over time; sunscreen helps protect it.
 
+## How long does it take to see a difference?
+
+Muscle grows slowly, especially after 50. With 2 to 3 strength sessions a week, most people notice their arms feel stronger within a few weeks, while a visible change in shape usually takes two to three months or more. Keep the weights light enough to move with good form, and increase them gradually as the exercises get easier — that steady progression is what makes muscle grow.
+
 ## What to do about loose skin
 
 1. **Start strength training early**, ideally while you are still losing weight, 2 to 3 days a week. Keeping muscle also helps your strength and balance.

@@ -66,6 +66,16 @@ The CDC lists walking heel-to-toe, standing on one foot and standing up from a s
 
 Balance depends on your muscles as much as on your inner ear. Strong calves and ankles help you catch yourself when you trip; strong thighs and hips get you up from a chair or out of a car; a strong core keeps your trunk steady. That is why the routine below adds light strength moves to the balance drills.
 
+## A 10-minute balance routine
+
+Put the drills and the strength moves together into one short session you can repeat most days:
+
+1. **Warm up (2 minutes):** march in place holding the counter, then roll your shoulders.
+2. **Balance drills (4 minutes):** stand on one foot, 3 times per side; walk heel-to-toe for 10 steps, twice.
+3. **Strength (4 minutes):** one set of each exercise below — calf raises, squat to press, farmer hold and side bends.
+
+Twice a week, do the full strength routine with 2 sets instead of 1.
+
 ## How to practice safely
 
 - Keep a chair or counter within reach every time.

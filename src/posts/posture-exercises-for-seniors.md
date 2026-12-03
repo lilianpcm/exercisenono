@@ -57,6 +57,10 @@ Posture exercises do two things: **strengthen the muscles at the back** (upper b
 
 <!--cta-->
 
+## Why does posture change with age?
+
+Several things add up over the years: muscles that hold the spine upright get weaker, the chest muscles get tight from sitting and reaching forward, and the discs between the vertebrae lose some height. Bone loss can also change the shape of the upper spine. Some of these changes can't be undone, but strength and flexibility work can make a real difference in how tall and comfortable you feel.
+
 ## The posture no-nos
 
 - **Forcing your shoulders back hard and holding them stiff.** Good posture is relaxed, not rigid.

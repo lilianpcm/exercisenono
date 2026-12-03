@@ -71,6 +71,10 @@ When your muscles contract, they pull on the bones they are attached to, and tha
 
 Keep your back straight when you lift, and bend at the hips and knees instead of the waist.
 
+## How much exercise do your bones need?
+
+Consistency matters more than intensity. A practical weekly target for most older adults is the same as the general guideline: about 150 minutes of moderate activity such as brisk walking, plus strength training on at least 2 days. Bones adapt slowly, so think in months and years rather than weeks — and keep going, because the benefits fade when you stop.
+
 ## How to start
 
 1. Talk to your doctor if you have low bone density, osteoporosis or a past fracture.
