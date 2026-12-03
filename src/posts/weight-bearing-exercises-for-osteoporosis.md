@@ -50,7 +50,6 @@ sources:
     url: "https://www.mayoclinic.org/diseases-conditions/osteoporosis/in-depth/osteoporosis/art-20044989"
   - name: "OrthoInfo (AAOS) — Exercise and Bone Health"
     url: "https://www.orthoinfo.org/staying-healthy/exercise-and-bone-health/"
-review: true
 ---
 
 Bone is living tissue: like muscle, it gets stronger when it is asked to work. As we age, especially after menopause, bone density tends to drop and the risk of osteoporosis rises. Exercise is one of the pillars of keeping bones strong — but the type of exercise matters.

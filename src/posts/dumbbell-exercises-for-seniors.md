@@ -58,7 +58,6 @@ sources:
     url: "https://www.nia.nih.gov/health/exercise-and-physical-activity"
   - name: "Harvard Health Publishing — Easy upper-body boosters"
     url: "https://www.health.harvard.edu/staying-healthy/easy-upper-body-boosters"
-review: true
 ---
 
 This dumbbell workout for seniors uses six standing exercises that work the whole body: shoulders, arms, upper back, legs and core. You only need a pair of light dumbbells and a sturdy chair or counter nearby for balance. It takes about 20 minutes, including a short warm-up.

@@ -47,5 +47,4 @@ sources:
   url: https://www.nia.nih.gov/health/exercise-and-physical-activity
 date: &id001 2026-12-03
 updated: *id001
-review: true
 ---

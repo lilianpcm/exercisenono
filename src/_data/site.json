@@ -32,10 +32,11 @@
   "home": {
     "_sobre": "Blocos da home escolhidos à mão. Use o nome do arquivo (sem .md) dos posts e do produto.",
     "popular": [
-      "example-dumbbell-routine",
-      "example-common-mistake-article"
+      "dumbbell-exercises-for-seniors",
+      "exercises-that-burn-belly-fat",
+      "best-exercises-for-balance-for-seniors"
     ],
-    "printable_of_the_week": "dumbbell-workout-men-over-50",
+    "printable_of_the_week": "standing-dumbbell-exercises-seniors",
     "free_printable": {
       "title": "The Exercise No-No List + 5-Minute Warm-Up",
       "summary": "10 common exercise mistakes and a 5-minute warm-up for any workout. Free printable PDF, A4 and US Letter, sent to your inbox.",

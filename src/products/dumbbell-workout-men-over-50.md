@@ -5,7 +5,7 @@ seo_title: Dumbbell Workout for Men Over 50 — Printable PDF
 description: 'Printable dumbbell workout for men over 50: 16 strength exercises with a step-by-step guide and video demos. Instant PDF, A4 and US Letter.'
 category: balance
 etsy_url: https://www.etsy.com/listing/4619660473/dumbbell-workout-for-men-over-50-senior
-index: false
+index: true
 cover: products/dumbbell-workout-men-over-50/dumbbell-workout-men-over-50-cover.png
 cover_alt: Dumbbell Workout for Men Over 50 printable chart, step-by-step guide and video demos
 includes:

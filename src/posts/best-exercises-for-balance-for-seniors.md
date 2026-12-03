@@ -44,7 +44,6 @@ sources:
     url: "https://www.cdc.gov/physical-activity-basics/adding-older-adults/what-counts.html"
   - name: "National Institute on Aging — Exercise and Physical Activity"
     url: "https://www.nia.nih.gov/health/exercise-and-physical-activity"
-review: true
 ---
 
 Balance is not something you either have or lose with age — it is a skill, and it improves with practice. That matters, because according to the CDC, more than 1 in 4 adults 65 and older falls each year, and falls are the leading cause of injury in this age group. A few minutes of the right exercises most days can help you stay steady and independent.

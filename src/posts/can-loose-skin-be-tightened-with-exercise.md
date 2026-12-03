@@ -44,7 +44,6 @@ sources:
     url: "https://www.healthline.com/nutrition/loose-skin-after-weight-loss"
   - name: "CDC — Older Adult Activity: An Overview"
     url: "https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html"
-review: true
 ---
 
 After losing weight — with diet, exercise or weight-loss medicines — many people notice loose skin on the arms, belly or neck. It is a common and normal result, and many people search for exercises to tighten loose skin from weight loss. So can exercise fix it? Partly: it can't shrink skin, but it can change what is underneath.

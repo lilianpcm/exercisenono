@@ -46,5 +46,4 @@ sources:
   url: https://www.health.harvard.edu/staying-healthy/easy-upper-body-boosters
 date: &id001 2026-12-03
 updated: *id001
-review: true
 ---

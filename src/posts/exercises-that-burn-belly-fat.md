@@ -42,7 +42,6 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10680576/"
   - name: "CDC — Older Adult Activity: An Overview"
     url: "https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html"
-review: true
 ---
 
 "Exercises that burn belly fat" is one of the most searched fitness questions — and the honest answer is a little disappointing at first: no exercise burns fat from one chosen spot. The good news is that the things that *do* work are simple and fit well at home, at any age.

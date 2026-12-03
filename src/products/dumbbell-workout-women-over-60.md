@@ -6,7 +6,6 @@ description: 'Printable dumbbell workout chart for women over 60: 16 gentle exer
 category: balance
 etsy_url: https://www.etsy.com/listing/4622002130
 index: true
-review: true
 cover: products/dumbbell-workout-women-over-60/dumbbell-workout-women-over-60-cover.jpg
 cover_alt: Dumbbell Workout for Women Over 60 printable chart with 16 exercises, video demos and fitness planner
 includes:

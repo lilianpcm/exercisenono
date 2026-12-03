@@ -6,7 +6,6 @@ description: Printable chart with 16 standing dumbbell exercises for seniors and
 category: balance
 etsy_url: https://www.etsy.com/listing/4622037803
 index: true
-review: true
 cover: products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-cover.jpg
 cover_alt: Standing Dumbbell Exercises for Seniors printable chart with 16 exercises, video demos and fitness planner
 includes:

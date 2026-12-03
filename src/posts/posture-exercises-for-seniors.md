@@ -40,7 +40,6 @@ sources:
     url: "https://www.mayoclinic.org/diseases-conditions/osteoporosis/in-depth/osteoporosis/art-20044989"
   - name: "National Institute on Aging — Exercise and Physical Activity"
     url: "https://www.nia.nih.gov/health/exercise-and-physical-activity"
-review: true
 ---
 
 Slouching is not just a habit — over the years, long hours sitting, looking down at phones and weaker upper-back muscles pull the shoulders forward and the head ahead of the body. The good news: the muscles that hold you upright respond to training at any age.

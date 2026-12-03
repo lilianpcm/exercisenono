@@ -60,5 +60,4 @@ sources:
   url: https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html
 date: &id001 2026-12-03
 updated: *id001
-review: true
 ---

@@ -6,7 +6,6 @@ description: 'Printable arm workout for women over 50: 16 upper-body dumbbell ex
 category: balance
 etsy_url: https://www.etsy.com/listing/4622045479
 index: true
-review: true
 cover: products/dumbbell-arm-workout-women-over-50/dumbbell-arm-workout-women-over-50-cover.jpg
 cover_alt: Dumbbell Arm Workout for Women Over 50 printable chart with 16 exercises, video demos and fitness planner
 includes:
