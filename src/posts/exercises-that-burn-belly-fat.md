@@ -27,6 +27,8 @@ exercises:
     dose: "3 × 30 SECONDS"
     note: "Standing tall under load trains the deep stomach muscles the way daily life does."
 faq:
+  - q: "What are the best exercises for belly fat loss for men?"
+    a: "The same as for women: big compound strength moves (squats, rows, presses, carries) 2 to 3 days a week, plus regular aerobic activity. Men tend to store more fat around the belly, but they lose it with the whole-body approach too, not with crunches."
   - q: "What is the best exercise to lose belly fat for seniors?"
     a: "There is no single best one. A routine that combines brisk walking or other aerobic activity with 2 days a week of whole-body strength exercises — squats, rows, presses — is what helps reduce overall fat, including around the belly."
   - q: "Do crunches burn belly fat?"
@@ -47,7 +49,7 @@ review: true
 
 ## Do ab exercises burn belly fat?
 
-No — not by themselves. When you exercise, your body draws energy from fat stored all over the body, not only from the area you are working. The National Strength and Conditioning Association (NSCA) puts it plainly: the body does not pull fat from the specific area whose muscles you are training, and it recommends compound strength exercises, cardio and diet for fat loss instead.
+No — not by themselves. Doing belly exercises to lose belly fat is one of the most common fitness no-nos. When you exercise, your body draws energy from fat stored all over the body, not only from the area you are working. The National Strength and Conditioning Association (NSCA) puts it plainly: the body does not pull fat from the specific area whose muscles you are training, and it recommends compound strength exercises, cardio and diet for fat loss instead.
 
 A frequently cited 2011 study tested this directly: adults did seven abdominal exercises, five days a week, for six weeks. Their core muscles got stronger, but belly fat, waist size and skinfolds did not change compared with people who did not do the exercises.
 
@@ -55,12 +57,16 @@ A 2023 trial in men found slightly more fat use near the stomach after long abdo
 
 <!--cta-->
 
-## What helps reduce belly fat instead?
+## Diet and exercise to reduce belly fat: what works
 
 1. **Strength training for the whole body, 2 days a week.** Big moves that use many muscles at once — squats, rows, presses, carries — help you keep and build muscle. The CDC recommends muscle-strengthening activities on at least 2 days a week for adults 65 and older.
 2. **Regular aerobic activity.** Brisk walking counts. The CDC target for older adults is 150 minutes of moderate activity a week, for example 30 minutes, 5 days a week.
 3. **Food habits.** Exercise works best together with eating patterns you can keep, such as more vegetables, enough protein and fewer sugary drinks. Talk to your doctor or a dietitian about what fits your health.
 4. **Patience with the mirror.** Where your body loses fat first is largely genetic. Keep going with the whole plan, and the belly follows.
+
+## Exercises for belly fat for seniors
+
+After 60, the same rules apply, with a gentler start. Walking is the easiest aerobic base: begin with 10 minutes a day and build up. Add two strength sessions a week with light dumbbells, using standing moves like the squat to press and the bent-over row, and keep a chair nearby for balance. Muscle helps your body use energy all day, and keeping it matters more with every decade.
 
 ## Should you skip ab exercises then?
 

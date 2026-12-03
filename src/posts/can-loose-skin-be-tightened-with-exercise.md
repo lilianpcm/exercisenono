@@ -27,6 +27,10 @@ exercises:
     dose: "3 × 10 REPS"
     note: "Works the upper back and the back of the shoulders."
 faq:
+  - q: "What is the best exercise to tighten loose belly skin?"
+    a: "There is no exercise that shrinks belly skin. Whole-body strength training and core work can firm the muscles underneath, which may improve how the area looks, but large amounts of loose belly skin usually need medical advice."
+  - q: "Do neck exercises for loose skin under the chin work?"
+    a: "There is little research showing that facial or neck exercises tighten skin. Gentle neck exercises are fine for mobility and posture, but do not expect them to remove loose skin under the chin."
   - q: "Can exercise tighten loose skin on the arms?"
     a: "It can't shrink the skin, but arm and shoulder strength exercises build muscle under it, which often makes the upper arms look firmer. Results take a few months of regular training."
   - q: "Can exercise tighten loose belly skin?"
@@ -43,7 +47,7 @@ sources:
 review: true
 ---
 
-After losing weight — with diet, exercise or weight-loss medicines — many people notice loose skin on the arms, belly or neck. It is a common and normal result. So can exercise fix it? Partly: it can't shrink skin, but it can change what is underneath.
+After losing weight — with diet, exercise or weight-loss medicines — many people notice loose skin on the arms, belly or neck. It is a common and normal result, and many people search for exercises to tighten loose skin from weight loss. So can exercise fix it? Partly: it can't shrink skin, but it can change what is underneath.
 
 ## Can loose skin be tightened with exercise?
 
@@ -52,6 +56,10 @@ Not directly. Skin that was stretched for a long time loses some of its ability 
 What exercise *can* do is build muscle under the skin. When fat leaves an area, the skin has less to cover; adding muscle there fills some of that space, so the area looks firmer and more toned. This works best on the **arms and shoulders**, where muscle responds well to simple dumbbell exercises.
 
 <!--cta-->
+
+## Exercises to tighten loose skin on arms
+
+The upper arms respond best. Train the front of the arm (bicep curls), the back of the arm (triceps exercises such as overhead extensions or kickbacks), the shoulders (lateral and front raises) and the upper back (rows). Two or three sessions a week, 2 to 3 sets of 10 to 12 reps each, with weights that make the last reps challenging, is a good start.
 
 ## What affects how loose your skin is?
 

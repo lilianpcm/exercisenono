@@ -15,7 +15,7 @@ key_takeaways:
   - "Rounded shoulders and a forward head often come from weak upper-back muscles and long hours sitting."
   - "Strengthening the upper back and core, plus gentle chest stretches, helps you stand taller."
   - "If you have osteoporosis or back pain, check with your doctor before starting new exercises."
-exercises_heading: "Posture-building moves"
+exercises_heading: "Posture exercises for seniors with pictures"
 exercises:
   - ref: bent-over-row
     dose: "2 × 10 REPS"
@@ -47,7 +47,7 @@ Slouching is not just a habit — over the years, long hours sitting, looking do
 
 ## What are the best posture exercises for seniors?
 
-Posture exercises do two things: **strengthen the muscles at the back** (upper back, shoulders, core) and **open the front** (chest and shoulders). Try these daily habits along with the strength moves below:
+Posture exercises do two things: **strengthen the muscles at the back** (upper back, shoulders, core) and **open the front** (chest and shoulders). These postural exercises for elderly adults are simple and safe for most people. Try these daily habits along with the strength moves below:
 
 1. **Chin tuck.** Sitting or standing tall, gently draw your chin straight back (like making a double chin), hold 3 seconds, release. Repeat 10 times.
 2. **Shoulder blade squeeze.** Squeeze your shoulder blades together and down, hold 5 seconds, release. Repeat 10 times.
@@ -67,6 +67,6 @@ Several things add up over the years: muscles that hold the spine upright get we
 - **Only stretching, never strengthening.** Without stronger back muscles, the shoulders drift forward again.
 - **Deep forward bends or twists** if you have osteoporosis — keep your spine long and bend at the hips instead.
 
-## How often?
+## Exercises to improve posture for seniors: how often?
 
 Do the habits above every day, and add the strength exercises 2 to 3 days a week. If you have back pain, osteoporosis or a curved upper back (kyphosis), a physical therapist can tailor a plan for you.

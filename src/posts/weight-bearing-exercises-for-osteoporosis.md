@@ -31,6 +31,10 @@ exercises:
     dose: "2 × 30 SECONDS"
     note: "Standing tall with weights builds grip and postural strength."
 faq:
+  - q: "What are good exercises for osteoporosis in the hips?"
+    a: "Weight-bearing activities on your feet (brisk walking, stair climbing) and strength moves for the legs and hips, such as squats to a chair, sit-to-stand and step-ups, load the hip bones. Hold a chair for balance and ask your doctor what is safe for you."
+  - q: "Are core exercises safe for osteoporosis?"
+    a: "Core strength is helpful, but avoid crunches and sit-ups, which bend the spine forward. Standing core work, such as the farmer hold, and exercises that keep the spine long are usually safer choices; a physical therapist can guide you."
   - q: "What are the best weight-bearing exercises for osteoporosis?"
     a: "Brisk walking, stair climbing, dancing and low-impact aerobics are common weight-bearing choices; combine them with strength training 2 to 3 days a week. Your doctor can tell you how much impact is safe for you."
   - q: "Is walking enough to prevent osteoporosis?"
@@ -59,7 +63,7 @@ NIAMS, part of the National Institutes of Health, recommends a combination of we
 
 <!--cta-->
 
-## Why strength training helps bones too
+## Osteoporosis exercises with weights: why strength training helps
 
 When your muscles contract, they pull on the bones they are attached to, and that pull stimulates the bone to get stronger. Bone strengthening is also site-specific: walking helps the legs and hips but not the wrists. That is why a good routine includes upper-body and back exercises as well as walking.
 
@@ -74,6 +78,10 @@ Keep your back straight when you lift, and bend at the hips and knees instead of
 ## How much exercise do your bones need?
 
 Consistency matters more than intensity. A practical weekly target for most older adults is the same as the general guideline: about 150 minutes of moderate activity such as brisk walking, plus strength training on at least 2 days. Bones adapt slowly, so think in months and years rather than weeks — and keep going, because the benefits fade when you stop.
+
+## Osteoporosis: diet and exercise work together
+
+Exercise is only one part of bone health. Your bones also need enough calcium, vitamin D and protein, and habits like not smoking and limiting alcohol matter too. Ask your doctor whether you need a bone density test and how much calcium and vitamin D is right for you — exercise and diet work best together.
 
 ## How to start
 

@@ -46,7 +46,7 @@ faq:
   - q: "How often should seniors do dumbbell exercises?"
     a: "The CDC recommends muscle-strengthening activities on at least 2 days a week for adults 65 and older. Leave a rest day between sessions that work the same muscles."
   - q: "Can I do these exercises sitting down?"
-    a: "The shoulder press and bicep curl can be done seated in a sturdy chair. If standing is hard, a seated routine is a good place to start."
+    a: "The shoulder press and bicep curl can be done seated in a sturdy chair. If standing is hard, seated dumbbell exercises for seniors are a good place to start: the Dumbbell Workout for Women Over 60 chart includes several of them."
   - q: "Is it too late to start lifting weights after 60 or 70?"
     a: "No. Research summarized by health agencies shows that older adults can gain strength with regular resistance training, even when they start late. Begin light and progress slowly."
 sources:

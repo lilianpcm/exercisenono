@@ -51,7 +51,7 @@ Balance is not something you either have or lose with age — it is a skill, and
 
 ## What are the best exercises for balance for seniors?
 
-Start with these simple drills. Do them next to a counter or sturdy chair you can hold:
+Start with these simple standing balance exercises for seniors. Do them next to a counter or sturdy chair you can hold:
 
 1. **Stand on one foot.** Hold the counter with both hands, lift one foot slightly and hold for 10 seconds. Switch sides. As it gets easier, hold with one hand, then a fingertip.
 2. **Heel-to-toe walk.** Walk in a straight line placing the heel of one foot right in front of the toes of the other, like on a tightrope. Keep a hand near the wall.
@@ -62,7 +62,7 @@ The CDC lists walking heel-to-toe, standing on one foot and standing up from a s
 
 <!--cta-->
 
-## Why does strength matter for balance?
+## Exercises to improve balance for seniors: why strength matters
 
 Balance depends on your muscles as much as on your inner ear. Strong calves and ankles help you catch yourself when you trip; strong thighs and hips get you up from a chair or out of a car; a strong core keeps your trunk steady. That is why the routine below adds light strength moves to the balance drills.
 
