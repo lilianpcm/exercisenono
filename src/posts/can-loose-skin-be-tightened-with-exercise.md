@@ -10,7 +10,9 @@ audience: senior-woman
 product: dumbbell-arm-workout-women-over-50
 date: 2026-12-03
 updated: 2026-12-03
-og_image: "products/dumbbell-arm-workout-women-over-50/dumbbell-arm-workout-women-over-50-cover.jpg"
+og_image: "blog/can-loose-skin-be-tightened-with-exercise.jpg"
+hero_image: "blog/can-loose-skin-be-tightened-with-exercise.jpg"
+hero_alt: "Woman in her 50s doing a bicep curl with a light dumbbell at home"
 key_takeaways:
   - "Exercise does not shrink skin, but strength training builds muscle under it, which can make loose areas look fuller and firmer."
   - "How much loose skin you have depends mostly on how much weight you lost, for how long you carried it, your age and genetics."

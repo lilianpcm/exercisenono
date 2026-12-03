@@ -10,7 +10,9 @@ audience: senior-woman
 product: standing-dumbbell-exercises-seniors
 date: 2026-12-03
 updated: 2026-12-03
-og_image: "products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-cover.jpg"
+og_image: "blog/exercises-that-burn-belly-fat.jpg"
+hero_image: "blog/exercises-that-burn-belly-fat.jpg"
+hero_alt: "Two older adults walking briskly side by side on a park path"
 key_takeaways:
   - "Hundreds of crunches will strengthen your stomach muscles, but they do not melt the fat on top of them — the NSCA calls spot reduction a myth."
   - "Fat loss comes from the whole body: strength training with big, multi-joint moves, regular aerobic activity and diet."

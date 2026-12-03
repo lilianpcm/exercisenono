@@ -10,7 +10,9 @@ audience: senior-woman
 product: dumbbell-workout-women-over-60
 date: 2026-12-03
 updated: 2026-12-03
-og_image: "products/dumbbell-workout-women-over-60/dumbbell-workout-women-over-60-cover.jpg"
+og_image: "blog/weight-bearing-exercises-for-osteoporosis.jpg"
+hero_image: "blog/weight-bearing-exercises-for-osteoporosis.jpg"
+hero_alt: "Older woman climbing outdoor stone steps with good posture"
 key_takeaways:
   - "Weight-bearing exercises (brisk walking, stair climbing, dancing) and strength training (free weights, bands, body weight) both help bones, according to NIAMS."
   - "Swimming and cycling are good for the heart but are not weight-bearing."

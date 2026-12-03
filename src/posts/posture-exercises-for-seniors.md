@@ -10,7 +10,9 @@ audience: senior-woman
 product: standing-dumbbell-exercises-seniors
 date: 2026-12-03
 updated: 2026-12-03
-og_image: "products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-cover.jpg"
+og_image: "blog/posture-exercises-for-seniors.jpg"
+hero_image: "blog/posture-exercises-for-seniors.jpg"
+hero_alt: "Senior man standing tall with his back against a wall to practice good posture"
 key_takeaways:
   - "Rounded shoulders and a forward head often come from weak upper-back muscles and long hours sitting."
   - "Strengthening the upper back and core, plus gentle chest stretches, helps you stand taller."

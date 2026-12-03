@@ -10,7 +10,9 @@ audience: senior-woman
 product: standing-dumbbell-exercises-seniors
 date: 2026-12-03
 updated: 2026-12-03
-og_image: "products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-cover.jpg"
+og_image: "blog/best-exercises-for-balance-for-seniors.jpg"
+hero_image: "blog/best-exercises-for-balance-for-seniors.jpg"
+hero_alt: "Senior woman standing on one leg while holding the back of a kitchen chair for balance"
 key_takeaways:
   - "About 1 in 4 adults 65 and older reports falling each year, and falls are the leading cause of injury in this age group (CDC)."
   - "The CDC lists balance activities such as walking heel-to-toe, standing on one foot and standing up from a chair."

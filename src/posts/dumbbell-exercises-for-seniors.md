@@ -10,11 +10,9 @@ audience: senior-woman
 product: standing-dumbbell-exercises-seniors
 date: 2026-12-03
 updated: 2026-12-03
-og_image: "products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-cover.jpg"
-pin_image: "products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-illustrations.jpg"
-pin_alt: "Dumbbell exercises for seniors: illustrated exercise cards with arrows and reps"
-hero_image: "products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-wall-mockup.jpg"
-hero_alt: "Printed dumbbell exercise chart for seniors hanging on a wall"
+og_image: "blog/dumbbell-exercises-for-seniors.jpg"
+hero_image: "blog/dumbbell-exercises-for-seniors.jpg"
+hero_alt: "Smiling older woman doing an overhead shoulder press with light dumbbells in her living room"
 key_takeaways:
   - "Light dumbbells (often 2 to 5 lb / 1 to 2 kg to start) are enough to build strength at home."
   - "The CDC recommends muscle-strengthening activity at least 2 days a week for adults 65 and older, working all major muscle groups."
