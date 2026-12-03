@@ -12,7 +12,7 @@ const safe = (fn, fallback) => (data) => {
 
 function entry(d) {
   const s = d.page.fileSlug;
-  if (d.type === "post") return d.catalog.posts.find((p) => p.slug === s);
+  if (d.type === "post") return d.catalog.allPosts.find((p) => p.slug === s);
   if (d.type === "exercise") return d.catalog.exercises[s];
   if (d.type === "product") return d.catalog.products[s];
   if (d.type === "category") return d.catalog.categories[d.key];

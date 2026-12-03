@@ -1,44 +1,60 @@
 ---
-name: "Shoulder Press"
-article: "a"                      # "a" ou "an", para o título "How to do a shoulder press"
-title: "[EXERCISE H1 — e.g. How to do a shoulder press with dumbbells]"
-seo_title: "[EXERCISE SEO TITLE — up to 60 characters]"
-description: "[EXERCISE META DESCRIPTION — up to 160 characters]"
-also_known_as: ["[OTHER NAME 1]", "[OTHER NAME 2]"]
-answer: "[DIRECT ANSWER — 1-2 sentences: what the exercise is and what it works]"
+name: Shoulder Press
+article: a
+title: How to do a dumbbell shoulder press (with good form)
+seo_title: 'Dumbbell Shoulder Press: How to Do It Right'
+description: How to do a dumbbell shoulder press step by step, with start and finish illustrations, common mistakes and easier and harder versions.
+also_known_as:
+- Overhead press
+- Overhead arm raise
+answer: The dumbbell shoulder press is an upper-body exercise where you push light weights from shoulder height up over your head and lower them with control. It strengthens the shoulders and the back of the arms, which helps with reaching up to shelves and cupboards.
 category: balance
-muscles: ["[MUSCLE 1]", "[MUSCLE 2]"]
-equipment: ["Dumbbells"]
+muscles:
+- Shoulders (deltoids)
+- Triceps
+- Upper back
+equipment:
+- A pair of light dumbbells
+- A sturdy chair (optional)
 steps:
-  - "[STEP 1 — start position]"
-  - "[STEP 2 — the movement]"
-  - "[STEP 3 — the return]"
-tip: "[ONE TIP — a short cue]"
+- Stand or sit tall with your feet flat on the floor. Hold the dumbbells at shoulder height, palms facing forward.
+- Press the weights up over your head until your arms are almost straight, without locking your elbows.
+- Lower the weights slowly back to shoulder height.
+tip: Keep your ribs down and your lower back neutral; do not arch backward to push the weights up.
 common_mistakes:
-  - "[MISTAKE 1 — what people do wrong and what to do instead]"
-  - "[MISTAKE 2]"
-  - "[MISTAKE 3]"
-easier: "[EASIER VERSION — 1-2 sentences]"
-harder: "[HARDER VERSION — 1-2 sentences]"
-# Uma versão por personagem: senior-woman, senior-man, woman-50, younger-woman, younger-man.
-# O post escolhe a versão pelo campo "audience"; se não houver, usa a primeira.
+- Arching the lower back to lift the weights — tighten your stomach and use a lighter weight.
+- Locking the elbows hard at the top — stop just short of straight.
+- Letting the weights drift forward of your head — press straight up.
+easier: Do the press seated in a sturdy chair, or press one arm at a time.
+harder: Press from a standing position with a slower lowering phase, or increase the weight slightly when 12 reps feel easy.
 variants:
-  - character: senior-man
-    start: "exercises/shoulder-press-senior-man-start.png"
-    finish: "exercises/shoulder-press-senior-man-finish.png"
-    alt: "Senior man doing a dumbbell shoulder press"
-    video:
-      mp4: "shoulder-press-senior-man.mp4"
-      webm: "shoulder-press-senior-man.webm"
-      gif: "shoulder-press-senior-man.gif"
-      width: 600
-      height: 854
+- character: senior-woman
+  start: exercises/shoulder-press-senior-woman-start.png
+  finish: exercises/shoulder-press-senior-woman-finish.png
+  alt: Senior woman doing a standing dumbbell shoulder press
+  video:
+    mp4: shoulder-press-senior-woman.mp4
+    webm: shoulder-press-senior-woman.webm
+    gif: shoulder-press-senior-woman.gif
+    width: 600
+    height: 820
+- character: senior-man
+  start: exercises/shoulder-press-senior-man-start.png
+  finish: exercises/shoulder-press-senior-man-finish.png
+  alt: Senior man doing a dumbbell shoulder press
 faq:
-  - q: "[QUESTION 1 — a real question people search about this exercise]"
-    a: "[ANSWER 1 — direct answer in 1-3 sentences]"
+- q: Is the shoulder press safe for seniors?
+  a: For most people it is, when done with light weights and slow, controlled movement. If you have a shoulder injury or pain when lifting your arms overhead, ask your doctor or a physical therapist first.
+- q: Should I do the shoulder press standing or sitting?
+  a: Both work the shoulders. Sitting gives more support and is easier on balance; standing also asks your core and legs to stabilize you.
 sources:
-  - name: "[SOURCE NAME — e.g. National Institute on Aging]"
-    url: "https://example.org/"
-date: 2026-11-16
-updated: 2026-11-16
+- name: National Institute on Aging — Exercise and Physical Activity
+  url: https://www.nia.nih.gov/health/exercise-and-physical-activity
+- name: Harvard Health Publishing — Easy upper-body boosters
+  url: https://www.health.harvard.edu/staying-healthy/easy-upper-body-boosters
+- name: 'CDC — Older Adult Activity: An Overview'
+  url: https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html
+date: &id001 2026-12-03
+updated: *id001
+review: true
 ---

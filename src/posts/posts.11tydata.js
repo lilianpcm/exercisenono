@@ -4,7 +4,7 @@ export default {
   type: "post",
   eleventyComputed: {
     permalink: (data) => {
-      const post = data.catalog?.posts?.find?.((p) => p.slug === data.page.fileSlug);
+      const post = data.catalog?.allPosts?.find?.((p) => p.slug === data.page.fileSlug);
       return post ? post.url : false; // rascunho (draft: true) não é publicado
     },
   },

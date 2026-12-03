@@ -63,7 +63,7 @@ layout: layouts/base.njk
   </div>
 
   {% set others = [] %}
-  {% for p in catalog.posts %}{% if p.slug != page.fileSlug and ((related and related.length and p.slug in related) or (not (related and related.length) and p.category == category)) and others.length < 3 %}{% set _ = others.push(p) %}{% endif %}{% endfor %}
+  {% for p in catalog.posts %}{% if p.slug != page.fileSlug and not p.placeholder and ((related and related.length and p.slug in related) or (not (related and related.length) and p.category == category)) and others.length < 3 %}{% set _ = others.push(p) %}{% endif %}{% endfor %}
   <section class="band" aria-labelledby="related-h" style="margin-top:var(--space-5)">
     <div class="wrap">
       {% if others.length %}
