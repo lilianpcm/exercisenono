@@ -2,8 +2,8 @@
 name: Bicep Curl
 article: a
 title: How to do a dumbbell bicep curl (with good form)
-seo_title: 'Dumbbell Bicep Curl: How to Do It Right'
-description: How to do a dumbbell bicep curl step by step, with start and finish illustrations, the common mistakes to skip and easier and harder versions.
+seo_title: 'Bicep Curls at Home: How to Do Them Right (With Pictures)'
+description: 'How to do bicep curls at home with dumbbells: illustrated steps, a short video, the common mistakes to skip and easier and harder versions.'
 also_known_as:
 - Arm curl
 - Dumbbell curl
@@ -59,5 +59,5 @@ sources:
 - name: 'CDC — Older Adult Activity: An Overview'
   url: https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html
 date: &id001 2026-12-03
-updated: *id001
+updated: 2026-12-18
 ---

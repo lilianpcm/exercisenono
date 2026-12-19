@@ -2,8 +2,8 @@
 name: Lateral Raise
 article: a
 title: How to do a dumbbell lateral raise (with good form)
-seo_title: 'Dumbbell Lateral Raise: How to Do It Right'
-description: How to do a dumbbell lateral raise step by step, with start and finish illustrations, common mistakes and easier and harder versions.
+seo_title: 'How to Do Lateral Raises Correctly (Illustrated Steps)'
+description: 'How to do lateral raises correctly at home: 3 illustrated steps, a short video, the mistakes to skip and easier versions for beginners and seniors.'
 also_known_as:
 - Side arm raise
 - Side raise
@@ -45,5 +45,5 @@ sources:
 - name: Harvard Health Publishing — Easy upper-body boosters
   url: https://www.health.harvard.edu/staying-healthy/easy-upper-body-boosters
 date: &id001 2026-12-03
-updated: *id001
+updated: 2026-12-18
 ---
