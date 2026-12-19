@@ -1,5 +1,5 @@
 ---
-# Post gerado pelo pipeline (posts.py) em 2026-12-17. Pauta: "best exercises for belly fat loss men" (keywords). RASCUNHO ate a Lilian aprovar.
+# Post gerado pelo pipeline (posts.py) em 2026-12-17. Pauta: "best exercises for belly fat loss men" (keywords). Aprovado pela Lilian em 19/12/2026.
 kind: article
 title: "Best Exercises for Belly Fat Loss Men Can Do at Home"
 seo_title: "Best Exercises for Belly Fat Loss for Men"
@@ -12,9 +12,8 @@ key_takeaways:
   - "No exercise selectively burns belly fat."
   - "Combine comfortable walking with strength work."
   - "Start small and build gradually."
-date: 2026-12-17
-updated: 2026-12-17
-draft: true
+date: 2026-12-21
+updated: 2026-12-21
 hero_image: "blog/belly-fat-exercises-for-men.jpg"
 og_image: "blog/belly-fat-exercises-for-men.jpg"
 hero_alt: "A sturdy chair by a bright window in a tidy living room"

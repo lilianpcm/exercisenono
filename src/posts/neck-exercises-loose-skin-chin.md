@@ -1,5 +1,5 @@
 ---
-# Post gerado pelo pipeline (posts.py) em 2026-12-17. Pauta: "neck exercises for loose skin under chin" (keywords). RASCUNHO ate a Lilian aprovar.
+# Post gerado pelo pipeline (posts.py) em 2026-12-17. Pauta: "neck exercises for loose skin under chin" (keywords). Aprovado pela Lilian em 19/12/2026.
 kind: article
 title: "Neck Exercises for Loose Skin Under Chin: What to Know"
 seo_title: "Neck Exercises for Loose Skin Under Chin"
@@ -12,9 +12,8 @@ key_takeaways:
   - "Neck exercises do not directly tighten loose skin."
   - "Try a small chin tuck without tipping your head."
   - "Stop if you feel pain or dizziness."
-date: 2026-12-17
-updated: 2026-12-17
-draft: true
+date: 2026-12-22
+updated: 2026-12-22
 hero_image: "blog/neck-exercises-loose-skin-chin.jpg"
 og_image: "blog/neck-exercises-loose-skin-chin.jpg"
 hero_alt: "A quiet home workout corner with a chair, mat and plant"

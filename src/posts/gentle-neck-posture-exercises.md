@@ -1,5 +1,5 @@
 ---
-# Post gerado pelo pipeline (posts.py) em 2026-12-17. Pauta: "neck posture exercises" (pedido). RASCUNHO ate a Lilian aprovar.
+# Post gerado pelo pipeline (posts.py) em 2026-12-17. Pauta: "neck posture exercises" (pedido). Aprovado pela Lilian em 19/12/2026.
 kind: article
 title: "Neck posture exercises: 2 gentle moves you can do in a chair"
 seo_title: "Neck posture exercises: 2 gentle seated moves"
@@ -12,9 +12,8 @@ key_takeaways:
   - "Glide your head back without looking down."
   - "Turn only as far as feels comfortable."
   - "Stop if pain increases or you feel dizzy."
-date: 2026-12-17
-updated: 2026-12-17
-draft: true
+date: 2026-12-20
+updated: 2026-12-20
 hero_image: "blog/gentle-neck-posture-exercises.jpg"
 og_image: "blog/gentle-neck-posture-exercises.jpg"
 hero_alt: "Close-up of a seated adult with relaxed hands resting on their knees."

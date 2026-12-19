@@ -1,5 +1,5 @@
 ---
-# Post gerado pelo pipeline (posts.py) em 2026-12-17. Pauta: "sway back posture exercises" (keywords). RASCUNHO ate a Lilian aprovar.
+# Post gerado pelo pipeline (posts.py) em 2026-12-17. Pauta: "sway back posture exercises" (keywords). Aprovado pela Lilian em 19/12/2026.
 kind: article
 title: "Sway Back Posture Exercises to Try Gently at Home"
 seo_title: "Sway Back Posture Exercises for Home"
@@ -12,9 +12,8 @@ key_takeaways:
   - "Sway back can describe different posture patterns."
   - "Use small movements instead of forcing your back flat."
   - "Stop if a movement causes pain or worsens symptoms."
-date: 2026-12-17
-updated: 2026-12-17
-draft: true
+date: 2026-12-19
+updated: 2026-12-19
 hero_image: "blog/sway-back-posture-exercises.jpg"
 og_image: "blog/sway-back-posture-exercises.jpg"
 hero_alt: "Feet in sneakers standing on a non-slip exercise mat"
