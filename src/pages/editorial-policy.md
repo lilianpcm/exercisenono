@@ -30,4 +30,4 @@ Each guide shows the date it was published and the date it was last updated. We 
 
 ## Free guides and printables
 
-The exercise guides on this site are free. Some pages show part of a routine; the complete routine, organized as a printable chart with a step-by-step guide and video demos, is sold as a printable PDF in our [Etsy shop](https://theshopcurator.etsy.com). Product links are clearly marked.
+The exercise guides on this site are free. Some pages show part of a routine; the complete routine, organized as a printable chart with a step-by-step guide, is sold as a printable PDF in our [Etsy shop](https://theshopcurator.etsy.com). Product links are clearly marked.

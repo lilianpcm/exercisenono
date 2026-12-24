@@ -90,7 +90,7 @@ Want this routine on paper? [Download the free PDF](/assets/pdf/dumbbell-exercis
 
 ## Which printable workout fits you?
 
-The full charts have 16 exercises each, a step-by-step guide with start and finish positions, and a short video demo of every move:
+The full charts have 16 exercises each and a step-by-step guide with start and finish positions:
 
 - [Standing Dumbbell Exercises for Seniors](/printables/standing-dumbbell-exercises-seniors/) — the complete standing version of this routine.
 - [Dumbbell Workout for Women Over 60](/printables/dumbbell-workout-women-over-60/) — gentle moves, several of them done seated.

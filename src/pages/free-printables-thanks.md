@@ -11,4 +11,4 @@ Your free printable, **The Exercise No-No List + 5-Minute Warm-Up**, is on its w
 
 **Don't see it?** Check your spam or promotions folder, and add hello@exercisenono.com to your contacts so our emails reach you.
 
-While you wait, browse our [printable workout charts](/printables/), each with a step-by-step guide and video demos.
+While you wait, browse our [printable workout charts](/printables/), each with a step-by-step guide.
