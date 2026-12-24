@@ -52,6 +52,7 @@ export default async function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy({ "src/assets/fonts": "assets/fonts", "src/assets/video": "assets/video", "src/assets/brand": "assets/brand", "src/assets/pins": "assets/pins", "src/assets/pdf": "assets/pdf", "src/api": "api" });
   eleventyConfig.addPassthroughCopy({ "src/assets/brand/favicon.ico": "favicon.ico" });
+  eleventyConfig.addPassthroughCopy({ "src/system/7f7e1c700f04437820116316ac1acc9f.txt": "7f7e1c700f04437820116316ac1acc9f.txt" });  // 24/12: chave IndexNow (Bing)
   eleventyConfig.addWatchTarget("src/assets/css/");
   eleventyConfig.addWatchTarget("src/assets/js/");
 
