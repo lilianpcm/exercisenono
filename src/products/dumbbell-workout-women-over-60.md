@@ -10,7 +10,7 @@ cover: products/dumbbell-workout-women-over-60/dumbbell-workout-women-over-60-co
 cover_alt: Dumbbell Workout for Women Over 60 printable chart with 16 exercises, step-by-step guide and fitness planner
 includes:
 - 16 illustrated dumbbell exercises on one chart
-- Step-by-step guide with start and finish positions
+- Step-by-step guide: every exercise illustrated and explained in 4 steps
 - 15-page Fitness Planner bonus
 - A4 and US Letter PDF
 thumbs:
@@ -24,7 +24,7 @@ thumbs:
   alt: 'What is included: exercise chart, step-by-step guide and the fitness planner bonus'
   caption: What's included
 - src: products/dumbbell-workout-women-over-60/dumbbell-workout-women-over-60-step-by-step-guide.jpg
-  alt: 'Step-by-step guide pages with start and finish positions'
+  alt: 'Step-by-step guide pages with every exercise illustrated and explained in four steps'
   caption: Step-by-step guide
 - src: products/dumbbell-workout-women-over-60/dumbbell-workout-women-over-60-fitness-planner.jpg
   alt: Pages of the 15-page fitness planner bonus
@@ -57,4 +57,4 @@ It is for women over 60 who want a simple strength routine at home with a pair o
 
 ## How do you use it?
 
-Print the one-page chart and keep it where you exercise. Each card shows the move, an arrow for the direction, one short instruction and the reps. When a move is new, read its page in the step-by-step guide first, with the start and finish position; after a few sessions, the chart alone is enough.
+Print the one-page chart and keep it where you exercise. Each card shows the move, an arrow for the direction, one short instruction and the reps. When a move is new, read its page in the step-by-step guide first; after a few sessions, the chart alone is enough.

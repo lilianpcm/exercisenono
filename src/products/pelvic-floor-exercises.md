@@ -10,7 +10,7 @@ cover: products/pelvic-floor-exercises/pelvic-floor-exercises-cover.jpg
 cover_alt: 'Pelvic Floor Exercises printable chart and step-by-step guide'
 includes:
 - 16 illustrated exercises on one chart
-- Step-by-step guide with start and finish positions
+- Step-by-step guide: every exercise illustrated and explained in 4 steps
 - 15-page Fitness Planner bonus
 - A4 and US Letter PDF
 thumbs:
@@ -21,7 +21,7 @@ thumbs:
   alt: 'What is included in the kit'
   caption: 'What''s included'
 - src: products/pelvic-floor-exercises/pelvic-floor-exercises-step-by-step-guide.jpg
-  alt: 'Step-by-step guide pages with start and finish positions'
+  alt: 'Step-by-step guide pages with every exercise illustrated and explained in four steps'
   caption: 'Step-by-step guide'
 - src: products/pelvic-floor-exercises/pelvic-floor-exercises-fitness-planner.jpg
   alt: '15-Page Fitness Planner bonus'
@@ -47,4 +47,4 @@ It is for people who want to practice pelvic floor engagement and relaxation and
 
 ## How do you use it?
 
-Print the chart and keep it where you train. Each card shows the move, an arrow for the direction, one short instruction and the sets and reps. Read the step-by-step guide the first time you try a move: it shows the start and finish position and explains it in four steps.
+Print the chart and keep it where you train. Each card shows the move, an arrow for the direction, one short instruction and the sets and reps. Read the step-by-step guide the first time you try a move: it shows the move and explains it in four steps.

@@ -10,7 +10,7 @@ cover: products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-
 cover_alt: Standing Dumbbell Exercises for Seniors printable chart with 16 exercises, step-by-step guide and fitness planner
 includes:
 - 16 illustrated dumbbell exercises on one chart
-- Step-by-step guide with start and finish positions
+- Step-by-step guide: every exercise illustrated and explained in 4 steps
 - 15-page Fitness Planner bonus
 - A4 and US Letter PDF
 thumbs:
@@ -24,7 +24,7 @@ thumbs:
   alt: 'What is included: exercise chart, step-by-step guide and the fitness planner bonus'
   caption: What's included
 - src: products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-step-by-step-guide.jpg
-  alt: 'Step-by-step guide pages with start and finish positions'
+  alt: 'Step-by-step guide pages with every exercise illustrated and explained in four steps'
   caption: Step-by-step guide
 - src: products/standing-dumbbell-exercises-seniors/standing-dumbbell-exercises-seniors-fitness-planner.jpg
   alt: Pages of the 15-page fitness planner bonus
@@ -58,4 +58,4 @@ It is for older adults and beginners who can stand comfortably for a short worko
 
 ## How do you use it?
 
-Print the chart and keep it near the space where you exercise, with a chair or counter close by for balance. Each card shows the move, an arrow for the direction, one short instruction and the reps. Check the step-by-step guide, with the start and finish position, the first time you try a move.
+Print the chart and keep it near the space where you exercise, with a chair or counter close by for balance. Each card shows the move, an arrow for the direction, one short instruction and the reps. Check the step-by-step guide the first time you try a move.

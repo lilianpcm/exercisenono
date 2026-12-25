@@ -10,7 +10,7 @@ cover: products/dumbbell-arm-workout-women-over-50/dumbbell-arm-workout-women-ov
 cover_alt: Dumbbell Arm Workout for Women Over 50 printable chart with 16 exercises, step-by-step guide and fitness planner
 includes:
 - 16 illustrated dumbbell exercises on one chart
-- Step-by-step guide with start and finish positions
+- Step-by-step guide: every exercise illustrated and explained in 4 steps
 - 15-page Fitness Planner bonus
 - A4 and US Letter PDF
 thumbs:
@@ -24,7 +24,7 @@ thumbs:
   alt: 'What is included: exercise chart, step-by-step guide and the fitness planner bonus'
   caption: What's included
 - src: products/dumbbell-arm-workout-women-over-50/dumbbell-arm-workout-women-over-50-step-by-step-guide.jpg
-  alt: 'Step-by-step guide pages with start and finish positions'
+  alt: 'Step-by-step guide pages with every exercise illustrated and explained in four steps'
   caption: Step-by-step guide
 - src: products/dumbbell-arm-workout-women-over-50/dumbbell-arm-workout-women-over-50-fitness-planner.jpg
   alt: Pages of the 15-page fitness planner bonus
@@ -55,4 +55,4 @@ It is for women over 50 who want a focused upper-body routine at home: arms, sho
 
 ## How do you use it?
 
-Print the chart and keep it where you exercise. Each card shows the move, an arrow for the direction, one short instruction and the reps. The step-by-step guide explains every exercise in four steps, with the start and finish position of each move.
+Print the chart and keep it where you exercise. Each card shows the move, an arrow for the direction, one short instruction and the reps. The step-by-step guide illustrates every exercise and explains it in four steps.
