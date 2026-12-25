@@ -10,7 +10,7 @@ cover: products/home-workout-no-equipment/home-workout-no-equipment-cover.jpg
 cover_alt: 'Home Workout No Equipment printable chart and step-by-step guide'
 includes:
 - 16 illustrated exercises on one chart
-- Step-by-step guide: every exercise illustrated and explained in 4 steps
+- Step-by-step guide with every exercise illustrated and explained in 4 steps
 - 15-page Fitness Planner bonus
 - A4 and US Letter PDF
 thumbs:

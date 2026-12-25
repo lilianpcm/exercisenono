@@ -10,7 +10,7 @@ cover: products/dumbbell-workout-women-over-60/dumbbell-workout-women-over-60-co
 cover_alt: Dumbbell Workout for Women Over 60 printable chart with 16 exercises, step-by-step guide and fitness planner
 includes:
 - 16 illustrated dumbbell exercises on one chart
-- Step-by-step guide: every exercise illustrated and explained in 4 steps
+- Step-by-step guide with every exercise illustrated and explained in 4 steps
 - 15-page Fitness Planner bonus
 - A4 and US Letter PDF
 thumbs:
