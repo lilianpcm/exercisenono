@@ -5,10 +5,13 @@
 <script>
 // Google tag (Analytics) com consentimento: nada de cookie até a pessoa aceitar no aviso.
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-var enC=null;try{enC=localStorage.getItem("enn-consent")}catch(e){}
-gtag("consent","default",{analytics_storage:enC==="granted"?"granted":"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+var enC=null,enA=null;try{enC=localStorage.getItem("enn-consent");enA=localStorage.getItem("enn-ads")}catch(e){}
+// 27/12: publicidade so com ID em site.json > ads E aceite no aviso (chave propria, para o aviso voltar a perguntar a quem aceitou antes de existir anuncio)
+var adC=false&&enA==="granted"?"granted":"denied";
+gtag("consent","default",{analytics_storage:enC==="granted"?"granted":"denied",ad_storage:adC,ad_user_data:adC,ad_personalization:adC});
 gtag("js",new Date());
 </script>
+<script>dataLayer.push({"gtm.start":new Date().getTime(),event:"gtm.js"});</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KSFBZFSV"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dumbbell Shoulder Press: How to Do It Right | Exercise No No</title>
@@ -438,7 +441,7 @@ h3,h4{font-weight:700}
 .card.side-about{background:color-mix(in srgb,#ADD1DA 28%,#fff);border-color:color-mix(in srgb,#ADD1DA 60%,#fff)}
 .post-card__media{display:block;margin:-1px -1px 12px;border-radius:var(--radius-md) var(--radius-md) 0 0;overflow:hidden}.post-card__media img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}</style>
 <script>document.documentElement.className="js"</script>
-<script src="/assets/js/site.54daf9c0.js" defer></script>
+<script src="/assets/js/site.cd5d3de3.js" defer></script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
