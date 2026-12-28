@@ -17,6 +17,12 @@
     "source": "exercisenono",
     "medium": "blog"
   },
+  "ads": {
+    "_sobre": "Tags de anuncio (Lilian, 27/12/2026). Cole o ID de cada plataforma; vazio = nada carrega e o aviso de cookies fica como esta. Com qualquer ID preenchido, o aviso passa a pedir consentimento tambem para publicidade e as tags so carregam depois do Accept. Ao preencher, atualize a data do src/pages/privacy.md.",
+    "google_ads": "",
+    "pinterest_tag": "",
+    "bing_uet": ""
+  },
   "google_tag": "GTM-KSFBZFSV",
   "contact_email": "hello@exercisenono.com",
   "disclaimer_short": "General information, not medical advice. Check with your doctor before starting a new exercise program.",
